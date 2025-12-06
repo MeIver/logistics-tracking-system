@@ -1,0 +1,13 @@
+{
+    "name": "logistics-tracking-system",
+    "version": "1.0.0",
+    "description": "物流追踪系统 - 代码质量分析示例",
+    "main": "index.js",
+    "scripts": {
+        "start": "ts-node src/index.ts",
+        "analyze": "echo '运行代码质量分析...'"
+    },
+    "dependencies": {
+        "typescript": "^5.0.0"
+    }
+}
